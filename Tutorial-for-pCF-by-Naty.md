@@ -23,7 +23,7 @@ c) _*.b64_: simulated data
 You can upload up to two files at a time. This is usefull when you have two channels of adquisition. In the case of the _*.czi_ files you just need to upload one, the interface will interpreter the two channels and separate them.
 
 I will use simulations for the tutorial, they are available in this github, you can use them to replicate the results. 
-The first simulation is a box containing two populations separated by an impenetrable wall. On one side, the particles difuse with D= 1$\mu m**2$/s and the others with D= 1$\mu m**2$/s.
+The first simulation is a box containing two populations separated by an impenetrable wall. On one side, the particles difuse with D= 1 µm2/s and the others with D= 40 µm2/s.
 
 Once you uploaded the data, the kimogram will be displayed. 
 ![image2](https://github.com/user-attachments/assets/a3d6495f-2a9e-4485-878f-f8403da1f59a)
@@ -37,10 +37,20 @@ The _togggle kimogram_ is only relevant if you have more than one kimogram. I wi
 Finally, the _choose colormap_ option allows you to choose between a few different colormaps for your plots. The default is _smooth viridis_. If you are fond of the way the SimFCS plots looked, you can choose the jet colormap but be aware that the color gradient is not linear. For more info on that check [this page](https://matplotlib.org/stable/users/explain/colors/colormaps.html).
 
 Now lets turn our attention to the parameters table:
+![imgt3](https://github.com/user-attachments/assets/26bb6377-7665-4aa8-813f-17a184407f47)
 
-![image3](https://github.com/user-attachments/assets/db5d6da0-b5c0-426f-be75-fd7b63348db3)
 
 You should complete this information for the correlation to be performed. It is quite similar to the SimFCS Carpet Analysis window. Lets upack it:
 
-1) Line time: this is your adquisition time. line time = $frac{1}{Samplig frequency}$.
+*  Line time: this is your adquisition time. line time = 1/Sampling frequency. If you upload a _*.czi_ or _*.B64_ file, the interface will obtain this parameter from the metadata. The _*.tif_ files don't have that, so you will have to provide it.
+
+* First and last line: after exploring your data you should select the lines iver which you want to perform the correlation.
+
+* Distance (px): choose the pCF distance to compute. For autocorrelation write 0.
+
+* H and V smoothing: these are the smoothing performed horizontally (H) and vertically (V), which correspond to averaging pixels and lines correspondingly. The defaults are set to 4 pixels (in out case that matches the PSF size) and 10 lines. Feel free to change them as you like.
+
+* Reverse: click it if you want the correlation to be performed in reverse.
+
+* Normalize: click it if you want the amplitude of you pCF(dr) to be normalize by the G(0).
 
