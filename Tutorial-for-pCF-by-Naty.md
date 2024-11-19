@@ -3,7 +3,7 @@ Hello!
 This is a tutorial for the **pcf by Naty** interface. This interface was created to process line data and perform pair correlation function to your data. It is inspired by the famous SimFCS comercial program by Enrico Gratton. What we propouse is an update where we left out a lot of functions that we don't need for this particular analysis (the SimFCS does a lot more than pCF) and added some other funciton that we needed for analysis and the comertial version doesn't give. Plus, since it was written in Python, the code is open access and if the user choses to, can change and add more functions to it.
 
 
-**Let's start with the tutorial**
+# **Let's start with the tutorial**
 
 When you open the interface it should look like this:
 ![image1](https://github.com/user-attachments/assets/3377361b-e11d-466c-8f4d-dc8a437098fa)
@@ -36,5 +36,11 @@ The _h-lines_ button will open a new window where you can see the profile of int
 The _togggle kimogram_ is only relevant if you have more than one kimogram. I will get back to that later. 
 Finally, the _choose colormap_ option allows you to choose between a few different colormaps for your plots. The default is _smooth viridis_. If you are fond of the way the SimFCS plots looked, you can choose the jet colormap but be aware that the color gradient is not linear. For more info on that check [this page](https://matplotlib.org/stable/users/explain/colors/colormaps.html).
 
+Now lets turn our attention to the parameters table:
 
+![image3](https://github.com/user-attachments/assets/db5d6da0-b5c0-426f-be75-fd7b63348db3)
+
+You should complete this information for the correlation to be performed. It is quite similar to the SimFCS Carpet Analysis window. Lets upack it:
+
+1) Line time: this is your adquisition time.
 
