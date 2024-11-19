@@ -42,5 +42,5 @@ Now lets turn our attention to the parameters table:
 
 You should complete this information for the correlation to be performed. It is quite similar to the SimFCS Carpet Analysis window. Lets upack it:
 
-1) Line time: this is your adquisition time.
+1) Line time: this is your adquisition time. line time = $frac{1}{Samplig frequency}$.
 
