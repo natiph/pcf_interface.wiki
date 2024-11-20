@@ -72,10 +72,10 @@ As an example:
 ![profile2](https://github.com/user-attachments/assets/ebd9a0b6-0dc8-4345-9f4f-7a576dc6a32a)
 
 
-In my simulation the pixel size s 50nm so a t = 0.004s corresponds to a D = 40 µm2/s which is what I had simulated for this region. By changing which pixels I'm averaging I can, for example see the efect of the impenetrable wall in the middle. For the pixels correlation from one side to the other there is no clear correlation peak.
+In my simulation the pixel size is 50nm so for a pCF(16), t = 0.004s corresponds to a D = 40 µm2/s which is what I had simulated for this region. By changing which pixels I'm averaging I can, for example see the efect of the impenetrable wall in the middle. For the pixels correlation from one side to the other there is no clear correlation peak.
  
 
 ![profile3](https://github.com/user-attachments/assets/194fd376-7045-4779-9030-c322c66ae131)
 
 
-this concludes the most basic analysis you can do with this interface. Hope you like it :)
+This concludes the most basic analysis you can do with this interface. Hope you like it :)
