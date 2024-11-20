@@ -1,6 +1,6 @@
 Hello!
 
-This is a tutorial for the **pcf by Naty** interface. This interface was created to process line data and perform pair correlation function to your data. It is inspired by the famous SimFCS comercial program by Enrico Gratton. We made an open access update where we left out a lot of functions that we don't need for this particular analysis (the SimFCS does a lot more than pCF) and added some other funciton that we needed for analysis and the comertial version doesn't give. Plus, since it was written in Python, the code is open access and if the user choses to, can change and add more functions to it.
+This is a tutorial for the **pcf by Naty** interface. This interface was created to process line data and perform pair correlation function to your data. It is inspired by the famous SimFCS comercial program by Enrico Gratton. We made an open access update where we left out a lot of functions that we don't need for this particular analysis (the SimFCS does a lot more than pCF) and added some other funciton that we needed for analysis and the comercial version doesn't give. Plus, since it was written in Python, the code is open access and if the you want, you can change and add more functions to it.
 
 
 # **Let's start with the tutorial**
