@@ -58,7 +58,7 @@ You should complete this information for the correlation to be performed. It is 
 
 Once you have completed the table, click the _Apply pCF_ button. As an example, I will perform the pCF(16) on the simulation. It should open a new window where the kimogram for the computed corrrelation is displayed.
 
-![pcf_window](https://github.com/user-attachments/assets/972902bb-c966-4d92-b4a7-1f2e0d1a9961)
+![pcf_window](https://github.com/user-attachments/assets/e3fd14e1-819b-4f70-8e84-4f4448632895)
 
 
 If you want to save the correlation data click on the _Save data_ button and choose the file name and location. You can also save the correlation time with the _Save Time_ button. The _Save Plot_ one will save the kimogram as a _'*.png' file.
