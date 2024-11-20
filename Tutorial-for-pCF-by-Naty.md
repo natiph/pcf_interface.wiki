@@ -63,6 +63,7 @@ Once you have completed the table, click the _Apply pCF_ button. As an example, 
 
 If you want to save the correlation data click on the _Save data_ button and choose the file name and location. You can also save the correlation time with the _Save Time_ button. The _Save Plot_ one will save the kimogram as a _'*.png' file.
 By looking at the kimogram you can already see the diference in the two populations with different correlation times. To quantify it you can use the _Profile_ button at the bottom. It will open a window like this:
+
 ![image](https://github.com/user-attachments/assets/409edb73-37b4-4967-b53b-efcccbc63bb6)
 
 Never mind the _Channel 1_ part, that will only matter when you have a second channel. By choosing a pixel (and how many you want to average) you can plot the correlation. By clicking in a point in the plot, the values will be displayed on the bottom so you can get your correlation time. 
