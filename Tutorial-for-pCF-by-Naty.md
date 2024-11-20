@@ -46,9 +46,9 @@ You should complete this information for the correlation to be performed. It is 
 
 *  Line time: this is your adquisition time. line time = 1/Sampling frequency. If you upload a _*.czi_ or _*.B64_ file, the interface will obtain this parameter from the metadata. The _*.tif_ files don't have that, so you will have to provide it. Attention!! Your are suposse to provide this parameter in miliseconds (ms).
 
-* First and last line: after exploring your data you should select the lines iver which you want to perform the correlation.
+* First and last line: after exploring your data you should select the lines over which you want to perform the correlation.
 
-* Distance (px): choose the pCF distance to compute. For autocorrelation write 0.
+* Distance (px): choose the pCF distance to compute in pixels. For autocorrelation write 0.
 
 * H and V smoothing: these are the smoothing performed horizontally (H) and vertically (V), which correspond to averaging pixels and lines correspondingly. The defaults are set to 4 pixels (in out case that matches the PSF size) and 10 lines. Feel free to change them as you like.
 
