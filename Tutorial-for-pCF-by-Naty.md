@@ -54,3 +54,25 @@ You should complete this information for the correlation to be performed. It is 
 
 * Normalize: click it if you want the amplitude of you pCF(dr) to be normalize by the G(0).
 
+Once you have completed the table, click the _Apply pCF_ button. As an example, I will perform the pCF(16) on the simulation. It should open a new window where the kimogram for the computed corrrelation is displayed.
+
+![pcf_window](https://github.com/user-attachments/assets/972902bb-c966-4d92-b4a7-1f2e0d1a9961)
+
+
+If you want to save the correlation data click on the _Save data_ button and choose the file name and location. You can also save the correlation time with the _Save Time_ button. The _Save Plot_ one will save the kimogram as a _'*.png' file.
+By looking at the kimogram you can already see the diference in the two populations with different correlation times. To quantify it you can use the _Profile_ button at the bottom. It will open a window like this:
+![image](https://github.com/user-attachments/assets/409edb73-37b4-4967-b53b-efcccbc63bb6)
+
+Never mind the _Channel 1_ part, that will only matter when you have a second channel. By choosing a pixel (and how many you want to average) you can plot the correlation. By clicking in a point in the plot, the values will be displayed on the bottom so you can get your correlation time. 
+
+As an example:
+![profile2](https://github.com/user-attachments/assets/ebd9a0b6-0dc8-4345-9f4f-7a576dc6a32a)
+
+
+In my simulation the pixel size s 50nm so a t = 0.004s corresponds to a D = 40 µm2/s which is what I had simulated for this region. By changing which pixels I'm averaging I can, for example see the efect of the impenetrable wall in the middle. For the pixels correlation from one side to the other there is no clear correlation peak.
+ 
+
+![profile3](https://github.com/user-attachments/assets/194fd376-7045-4779-9030-c322c66ae131)
+
+
+this concludes the most basic analysis you can do with this interface. Hope you like it :)
