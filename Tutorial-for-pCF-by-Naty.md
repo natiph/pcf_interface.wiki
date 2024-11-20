@@ -16,8 +16,10 @@ On the left upper corner you have two buttons:
 
 This program allows three types of files:
 
-a) _*.czi_: which is the data format of the Zeiss files
-b) _*.tif_: typical image files. You can transform your .czi, .lsm etc into this format as well
+a)_*.czi_: which is the data format of the Zeiss files.
+
+b) _*.tif_: typical image files. You can transform your .czi, .lsm etc into this format as well.
+
 c) _*.b64_: simulated data
 
 You can upload up to two files at a time. This is usefull when you have two channels of adquisition. In the case of the _*.czi_ files you just need to upload one, the interface will interpreter the two channels and separate them.
