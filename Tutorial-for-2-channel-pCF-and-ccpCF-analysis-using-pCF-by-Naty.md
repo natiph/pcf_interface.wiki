@@ -49,5 +49,7 @@ Let's assume you already uploaded your data, you have completed the table data a
 ![control1_2](https://github.com/user-attachments/assets/df438d4d-9700-4a9e-8ce0-5ee1b37340ae)
 
 
+When you upload the files the interface should reflect it with a message. The you can run the correlation by clicking on the _Apply filtered pCF_ or _Apply filtered ccpCF_. 
+
 
 
