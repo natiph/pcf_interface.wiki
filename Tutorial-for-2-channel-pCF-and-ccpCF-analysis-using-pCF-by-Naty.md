@@ -41,7 +41,7 @@ As I said already, if you are adquiring data with two fluorosphores on simultane
 
 Let's assume you already uploaded your data, you have completed the table data and now you want to perform pCF over it. Now click on the _Spectral filter_ button. This will open a new window to upload the control files. You will be ask to upload the control for the first protein (assuming it is the one you want to study in channel 1). If you upload a _*.czi_ file it will automatically ask you for the control for the second protein. This file does not need to be a line adquisition, it can be an image. If instead you upload a _*.b64_  (which should be the first channel file for the control for protein 1) you will be ask to upload an additional file for protein 1. After you upload the second channel for the protein 1 it will ask for the files for the second protein 
 
-![flter](https://github.com/user-attachments/assets/74855b35-3bca-4e14-a8ca-692bf96c759f)
+![flter](https://github.com/user-attachments/assets/88cd83a0-154c-4bcf-9bec-9010132c0e51)
 
 
 ![controlfiles1](https://github.com/user-attachments/assets/e8bb71dd-7071-4023-8d7b-13de1fa5f071)
