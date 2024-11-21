@@ -1,6 +1,8 @@
 Hello!
 
-I'm assuming you already read the first tutorial. I suggest you do that first. Here I will tlk about how to use the interface for line data adquired in two channels. You can do the pair correlation separated for each channel or perform the cross correlation (ccpCF) between them. When dealing with two fluorosphores it is very likely you will have spectral bleeding. For correlation, this is catastrophic! Don't panic, we just need to filter the data. All this will be describe below.
+I'm assuming you already read the first tutorial. I suggest you do that first. Here I will show you how to use the interface for line data adquired in two channels. You can do the pair correlation separated for each channel or perform the cross correlation (ccpCF) between them. 
+
+When dealing with two fluorosphores it is very likely you will have spectral bleeding and for correlation, this is catastrophic! But don't panic, we just need to filter the data. All this will be describe below.
 Hope it's usefull.
 
 I will use a new simulation to ilustrate how to proceed. In this simulation there are two populations. One diffuses with D = 40  μm2/s, emiting mainly on channel 1 (1000000 cpms) but with a 2% bleeding in channel 2. The other populations has D = 1 μm2/s, emiting mainly on channel 2 (1000000 cpms) and with a 1% bleeding in channel 1. 
