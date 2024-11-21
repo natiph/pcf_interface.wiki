@@ -1,4 +1,7 @@
+# 2 channel pCF and ccpCF
+
 Hello!
+
 
 I'm assuming you already read the first tutorial. I suggest you do that first. Here I will show you how to use the interface for line data adquired in two channels. You can do the pair correlation separated for each channel or perform the cross correlation (ccpCF) between them. 
 
@@ -19,4 +22,21 @@ In the marvelous case where you are sure that you don't have any bleeding, you c
 ![2ch2](https://github.com/user-attachments/assets/01bcfe3b-31e7-4756-aae8-451c2aad00e6)
 
 
-You can also click on _Apply ccpCF_ which will correlate channel 1 to channel 2 
+You can also click on _Apply ccpCF_ which will correlate channel 1 to channel 2. The visualization is analogous to the pCF. _Ch1 to Ch2_ means that the correlation was performed analyzing the intensity on CH1 and correlationg it with the one on CH2 at dr pixels after. The inverse is performed under the label _Ch1 to Ch2_.
+
+
+For both the pCF and ccpCF, when you want to save the data it will open a window where you should select the location for the first file (CH1 or CH1 to CH2) after saving, it will automatically open a new saving window for CH2 or CH2 to CH1.
+
+![ccpcf](https://github.com/user-attachments/assets/9656f0f9-6dbf-40b5-84e9-9014d2e724d4)
+
+
+If you want to plot the _Profiles_ it will open a new window. By toggeling the channel button in the profile window you can change over which channel you want to plot the profiles. 
+
+![2ch_profiles](https://github.com/user-attachments/assets/d067832f-0c42-4e28-97de-eff2161edf40)
+
+
+## Filtering data
+
+
+
+
