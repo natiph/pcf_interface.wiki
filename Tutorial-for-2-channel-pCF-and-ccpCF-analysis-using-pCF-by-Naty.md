@@ -37,6 +37,17 @@ If you want to plot the _Profiles_ it will open a new window. By toggeling the c
 
 ## Filtering data
 
+As I said already, if you are adquiring data with two fluorosphores on simultaneus channels it is very likely you will have spectral bleeding from one channel to the other. For most techniques, by changing your adquisition set up you may make it negletable but for correlation, even a 1% bleeding can interfere in the calculation leading to innacurate results. To properly fix that, you should always take control measurements for each fluorosphore. It is necesary, for filtering the data, to know how much of each fluorosphore is colected by each channel. Once you have your data plus the controls you can use the interface to perform the filtering and correlation computation.
+
+Let's assume you already uploaded your data, you have completed the table data and now you want to perform pCF over it. Now click on the _Spectral filter_ button. This will open a new window to upload the control files. You will be ask to upload the control for the first protein (assuming it is the one you want to study in channel 1). If you upload a _*.czi_ file it will automatically ask you for the control for the second protein. This file does not need to be a line adquisition, it can be an image. If instead you upload a _*.b64_  (which should be the first channel file for the control for protein 1) you will be ask to upload an additional file for protein 1. After you upload the second channel for the protein 1 it will ask for the files for the second protein 
+
+![flter](https://github.com/user-attachments/assets/74855b35-3bca-4e14-a8ca-692bf96c759f)
+
+
+![controlfiles1](https://github.com/user-attachments/assets/e8bb71dd-7071-4023-8d7b-13de1fa5f071)
+
+![control1_2](https://github.com/user-attachments/assets/df438d4d-9700-4a9e-8ce0-5ee1b37340ae)
+
 
 
 
