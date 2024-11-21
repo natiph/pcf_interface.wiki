@@ -8,7 +8,7 @@ Hope it's usefull.
 I will use a new simulation to ilustrate how to proceed. In this simulation there are two populations. One diffuses with D = 40  μm2/s, emiting mainly on channel 1 (1000000 cpms) but with a 2% bleeding in channel 2. The other populations has D = 1 μm2/s, emiting mainly on channel 2 (1000000 cpms) and with a 1% bleeding in channel 1. 
 We will need two supporting measurements (in this case, simulations). For each fluorosphore we need a measurement where there is only one of them present. In the case of the simulations I just repeated the simulation with only one of the two populations. 
 
-First, open the interface and click on the _Load lines_ button. If you have confocal data in the format of _*.czi_ you will have only one file containing both channels. If you have _*.tif_ or _*.b64_ you should select to files to open, one per channel. When opened, the interface should look like this:
+First, open the interface and click on the _Load lines_ button. If you have confocal data in the format of _*.czi_ you will have only one file containing both channels. If you have _*.tif_ or _*.b64_ you should select two files to open, one per channel. When opened, the interface should look like this:
 
 ![2ch1](https://github.com/user-attachments/assets/5ef43691-600f-4223-8182-0cf32bb959cb)
 
