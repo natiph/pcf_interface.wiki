@@ -27,12 +27,17 @@ You can also click on _Apply ccpCF_ which will correlate channel 1 to channel 2.
 
 For both the pCF and ccpCF, when you want to save the data it will open a window where you should select the location for the first file (CH1 or CH1 to CH2) after saving, it will automatically open a new saving window for CH2 or CH2 to CH1.
 
-![ccpcf](https://github.com/user-attachments/assets/9656f0f9-6dbf-40b5-84e9-9014d2e724d4)
+![2ch_nofilter_pcf](https://github.com/user-attachments/assets/c53376b5-008d-4ad0-a9b7-cdaf2304ed16)
 
+![2ch_nofilter_ccpcf](https://github.com/user-attachments/assets/25d37622-7e9e-47e6-b154-a42ad5c660c0)
 
 If you want to plot the _Profiles_ it will open a new window. By toggeling the channel button in the profile window you can change over which channel you want to plot the profiles. 
 
-![2ch_profiles](https://github.com/user-attachments/assets/d067832f-0c42-4e28-97de-eff2161edf40)
+![2ch_profiles_nofilter2](https://github.com/user-attachments/assets/a7bf432c-d3e9-47db-9fe6-562a265cc72f)
+
+In the caso of the pCF for channel 2, you can see that the apparent D ≈ 60 μm2/s (an error of 50% over the simulation value). And if you see the ccpCF kimgrams or check the profiles you will see a possitive correlation even thogh this two types or particles are not correlating at all. That is due to the bleeding between the two channels.
+
+![2ch_profiles_nofilter_ccpcf](https://github.com/user-attachments/assets/f0e1376e-a448-44f7-9fca-4c02065b1c3a)
 
 
 ## Filtering data
@@ -49,7 +54,26 @@ Let's assume you already uploaded your data, you have completed the table data a
 ![control1_2](https://github.com/user-attachments/assets/df438d4d-9700-4a9e-8ce0-5ee1b37340ae)
 
 
-When you upload the files the interface should reflect it with a message. The you can run the correlation by clicking on the _Apply filtered pCF_ or _Apply filtered ccpCF_. 
+When you upload the files the interface should reflect it with a message. The you can run the correlation by clicking on the _Apply filtered pCF_ or _Apply filtered ccpCF_. This two computations will take a little longer to be completed, please be patient. Bear in mind that the program is filtearing each pixel of each line to be analysed before computing the corresponding correlation.
+For the example simulation the pCF (filtered) result should be something like this:
+
+![2ch_filter_pcf](https://github.com/user-attachments/assets/0319394c-6ee7-48d7-b086-66cfe3b107dd)
 
 
+![2ch_profiles_filter_ch1](https://github.com/user-attachments/assets/5d38c67b-ca30-401d-8479-541228789da8)
+
+![2ch_profiles_filter_ch2](https://github.com/user-attachments/assets/b03c2117-2510-440b-8599-5eb39cd2083c)
+
+Now we retrieve D ≈ 1.2 μm2/s and D ≈ 38 μm2/s (the simulated values where 1 and 40 μm2/s). Not only does the correlation for each channel improve, but if you look at the cross correlation after filtering, there is no more positive correlation between the two channels, proving that the filtering worked.
+
+![2ch_filter_ccpcf](https://github.com/user-attachments/a
+
+![2ch_profiles_filter_ch1_ccpcf](https://github.com/user-attachments/assets/4fe6e45d-6946-4e96-8001-af752aa9262a)
+
+
+![2ch_profiles_filter_ch2_ccpcf](https://github.com/user-attachments/assets/ed1d117b-5704-46be-bf93-c8494de537ac)
+
+Now you can try it no your own data! 
+
+Bye :)
 
