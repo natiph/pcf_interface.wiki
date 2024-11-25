@@ -19,7 +19,7 @@ The _toggle kimogram_ on the top allows you to change over which kimogram will t
 After exploring your data, you should decide the section of lines you want to analyse and complete the table data.
 In the marvelous case where you are sure that you don't have any bleeding, you can perform the pair correlation by clicking the _Apply pCF_ button. It should open a new window like this one:
 
-![2ch2](https://github.com/user-attachments/assets/01bcfe3b-31e7-4756-aae8-451c2aad00e6)
+![2ch_nofilter_pcf](https://github.com/user-attachments/assets/c53376b5-008d-4ad0-a9b7-cdaf2304ed16)
 
 
 You can also click on _Apply ccpCF_ which will correlate channel 1 to channel 2. The visualization is analogous to the pCF. _Ch1 to Ch2_ means that the correlation was performed analyzing the intensity on CH1 and correlationg it with the one on CH2 at dr pixels after. The inverse is performed under the label _Ch1 to Ch2_.
@@ -27,7 +27,6 @@ You can also click on _Apply ccpCF_ which will correlate channel 1 to channel 2.
 
 For both the pCF and ccpCF, when you want to save the data it will open a window where you should select the location for the first file (CH1 or CH1 to CH2) after saving, it will automatically open a new saving window for CH2 or CH2 to CH1.
 
-![2ch_nofilter_pcf](https://github.com/user-attachments/assets/c53376b5-008d-4ad0-a9b7-cdaf2304ed16)
 
 ![2ch_nofilter_ccpcf](https://github.com/user-attachments/assets/25d37622-7e9e-47e6-b154-a42ad5c660c0)
 
