@@ -155,7 +155,7 @@ For the example simulation the pCF (filtered) result should be something like th
 
 Now we retrieve D ≈ 1.2 μm2/s and D ≈ 38 μm2/s (the simulated values where 1 and 40 μm2/s). Not only does the correlation for each channel improve, but if you look at the cross correlation after filtering, there is no more positive correlation between the two channels, proving that the filtering worked.
 
-![2ch_filter_ccpcf](https://github.com/user-attachments/a
+![2ch_filter_ccpcf](https://github.com/user-attachments/assets/69a9764d-8551-43ee-94df-ce87af250d26)
 
 ![2ch_profiles_filter_ch1_ccpcf](https://github.com/user-attachments/assets/4fe6e45d-6946-4e96-8001-af752aa9262a)
 
